@@ -1,58 +1,49 @@
-# Hi, I'm Amirhossein 👋
+# Amirhossein Soltani
 
-Bioinformatician / Computational Biologist working at the interface of
-structural biology, genomics, and machine learning.
+**Computational biologist working on protein structure, genomics and machine learning**
 
-![Profile views](https://komarev.com/ghpvc/?username=AHS9877&color=blue&style=flat)
+I build reproducible computational workflows that connect molecular data to biological mechanisms. My research combines structural bioinformatics, multi-omics analysis and applied machine learning, with a particular interest in how protein conformational dynamics and genomic variation shape cellular function.
 
-- 🔬 MSc Bioinformatics, University of Leicester — dissertation on **AlphaFold3
-  modelling of P2X receptor conformational states** (published, *Journal of
-  Proteins and Proteomics*, 2025)
-- 🧬 Currently Lecturer in Bioinformatics/Genomics/Molecular Biology, and
-  freelance Bioinformatics Consultant
-- 🎓 Looking for a fully-funded PhD position in computational biology /
-  bioinformatics
-- 🛠️ Python, R, PyTorch/TensorFlow/Scikit-learn, Graph Neural Networks,
-  AlphaFold3/PyMOL/molecular docking, RNA-seq/scRNA-seq/ATAC-seq/ChIP-seq
-  (Seurat, Scanpy, DESeq2, edgeR, GATK), Docker/Snakemake/Nextflow/HPC/SLURM
+**Currently:** Lecturer in Bioinformatics, Genomics and Molecular Biology at Kavian Institute of Higher Education; freelance bioinformatics consultant.  
+**Education:** MSc Bioinformatics, University of Leicester.  
+**Research goal:** Fully funded PhD in computational biology / bioinformatics in Europe.
 
-## Tech stack
+## Selected research
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/-R-276DC3?style=flat&logo=r&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Snakemake](https://img.shields.io/badge/-Snakemake-039475?style=flat)
-![Nextflow](https://img.shields.io/badge/-Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
+### AlphaFold3 modelling of P2X receptor conformational states
+First-author study published in the *Journal of Proteins and Proteomics* (2025), applying AlphaFold3 to characterise P2X receptor conformational states and comparing computational predictions with experimental structural evidence.
 
-## Featured projects
+### AI in genomic medicine
+Lead author of a manuscript on the ethical challenges of AI in genomic medicine, currently under review at *AI and Ethics* (Springer Nature).
 
-| Project | What it demonstrates |
-|---|---|
-| [scRNA-seq Clustering Pipeline](https://github.com/AHS9877/scrna-seq-clustering-pipeline) | Single-cell analysis from first principles: QC, normalization, HVG selection, PCA, graph-based clustering, UMAP, marker gene detection |
-| [Protein Conformational Analysis Toolkit](https://github.com/AHS9877/protein-conformational-toolkit) | Structural bioinformatics: Kabsch superposition, RMSD, pore-radius profiling, contact maps, applied to a closed→open→desensitized ion-channel-like conformational cycle |
-| [DNA Promoter CNN](https://github.com/AHS9877/dna-promoter-cnn) | Deep learning on sequence data: 1D-CNN motif detector for promoter classification, benchmarked against a k-mer baseline (AUC 0.97 vs 0.95) |
-| [GNN for Molecular Property Prediction](https://github.com/AHS9877/gnn-molecular-property-prediction) | Graph Convolutional Network built from scratch in PyTorch, benchmarked against a composition-only baseline (R² 0.89 vs 0.81) |
+## Featured code
 
-Every project ships with a working pipeline, a reproducible synthetic
-dataset generator, and documented results.
+| Project | Scientific focus | What it shows |
+|---|---|---|
+| [Protein Conformational Analysis Toolkit](https://github.com/AHS9877/protein-conformational-toolkit) | Structural bioinformatics | Kabsch superposition, RMSD, pore-radius profiling and contact-map analysis across protein conformational states |
+| [scRNA-seq Clustering Pipeline](https://github.com/AHS9877/scrna-seq-clustering-pipeline) | Single-cell genomics | QC, normalisation, highly variable genes, PCA, graph-based clustering, UMAP and marker-gene detection |
+| [DNA Promoter CNN](https://github.com/AHS9877/dna-promoter-cnn) | Regulatory genomics | 1D-CNN sequence model benchmarked against a k-mer baseline |
+| [GNN for Molecular Property Prediction](https://github.com/AHS9877/gnn-molecular-property-prediction) | Molecular machine learning | Graph convolutional network implemented in PyTorch and benchmarked against a composition-only baseline |
 
-## GitHub stats
+Each featured repository includes a documented workflow, an example dataset or data generator, and a clear statement of limitations. Synthetic benchmark results are labelled as such and are not presented as biological validation.
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=AHS9877&show_icons=true&theme=default&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AHS9877&layout=compact&hide_border=true)
+## Methods and tools
 
-## Publications
+**Structural biology:** AlphaFold3, PyMOL, molecular docking, PDB, UniProt  
+**Genomics and multi-omics:** RNA-seq, scRNA-seq, ATAC-seq, ChIP-seq, Seurat, Scanpy, DESeq2, edgeR, GATK  
+**Machine learning:** Python, R, PyTorch, TensorFlow, scikit-learn, graph neural networks  
+**Reproducible research:** Git, Docker, Snakemake, Nextflow, Linux/HPC, SLURM, Jupyter, LaTeX
 
-- First author, AlphaFold3 modelling of P2X receptor conformational states,
-  *Journal of Proteins and Proteomics* (2025)
-- Co-author, "Artificial Intelligence in Genomic Medicine: Opportunities,
-  Challenges, and Ethical Considerations" — *AI and Ethics* (Springer Nature,
-  under review)
+## Experience highlights
 
-## Get in touch
+- More than five years across computational biology research, clinical data analysis, consulting and university teaching.
+- Research Assistant at the University of Leicester, contributing to AlphaFold3 structural modelling later published as a first-author paper.
+- Lecturer responsible for undergraduate teaching and computational laboratories in bioinformatics, genomics and molecular biology.
+- Experience translating complex analytical results for clinicians, students and non-specialist collaborators.
 
-📫 Open to PhD supervision conversations in computational biology,
-bioinformatics, structural biology, or genomics.
+## Contact
+
+- Email: amirsoltani199877@gmail.com
+- LinkedIn: https://www.linkedin.com/in/amirhossein1998
+
+I welcome conversations about fully funded PhD opportunities in computational biology, structural bioinformatics, genomics and biomedical machine learning.
